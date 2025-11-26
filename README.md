@@ -1,8 +1,9 @@
 # Analysing-Java-in-JMH-Performance-in Open-Source Java Systems
 # Overview
 This repository contains the analysis, scripts, and supporting material for the thesis:<br>
-“Analyzing Java Microbenchmark Harness (JMH) Performance in Open-Source Systems”
-Bachelor Thesis – Software Engineering and Management
+“Analyzing Java Microbenchmark Harness (JMH) Performance in Open-Source Systems”<br>
+Bachelor Thesis – Software Engineering and Management<br>
+The project is available on [https://gupea.ub.gu.se/handle/2077/84478?show=full&locale-attribute=sv]<br>
 
 The project investigates performance measurement practices in open-source Java projects using Java Microbenchmark Harness (JMH).<br>
 The study analyzes 586 microbenchmarks across 30 OSS projects, focusing on:<br>
