@@ -29,17 +29,17 @@ Python (Pandas, Matplotlib, NumPy, Seaborn)<br>
 Jupyter Notebook<br>
 JSON parsing + statistical modeling
 3. Analysis Steps<br>
-1. Data Extraction – parsing JMH JSON files A <br> 
-2. Cleaning – handling missing fields, inconsistent values B <br>
-3. Wrangling – restructuring into benchmark-level tables C <br>
-4.Statistical Analysis<br>
-Mean, median, std deviation<br>
-Measuring variability at steady state<br>
-Outlier identification<br>
+   - Data Extraction – parsing JMH JSON files  <br> 
+   - Cleaning – handling missing fields, inconsistent values  <br>
+   - Wrangling – restructuring into benchmark-level tables  <br>
+4. Statistical Analysis<br>
+  - Mean, median, std deviation<br>
+  - Measuring variability at steady state<br>
+  - Outlier identification<br>
 5. Visualization<br>
-Duration distribution<br>
-Per-iteration plots (first 100 iterations for stability)<br>
-Variability density plots<br>
+  - Duration distribution<br>
+  - Per-iteration plots (first 100 iterations for stability)<br>
+  - Variability density plots<br>
 
 ## How to Reproduce the Analysis
 ### Install dependencies
@@ -55,15 +55,16 @@ python scripts/calculate_stats.py
 python scripts/steady_state_plot.py
 
 
-# Dataset Reference
+## Dataset Reference
 The original dataset and extraction tools are publicly available:
 SEALAB Quality Group — ICPE Data Challenge (JMH Dataset)
 GitHub: SEALABQualityGroup/icpe-data-challenge-jmh
 
-# License 
+## License 
 This project is provided for research and educational purposes only.<br>
 All dataset copyrights belong to their original authors.<br>
-Author: <br>
+
+## Author: 
 Ayah Miqdad <br>
 Bachelor of Science – Software Engineering & Management <br>
 University of Gothenburg / Chalmers University of Technology <br>
