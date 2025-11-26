@@ -46,14 +46,14 @@ The dataset originates from Traini et al., containing JMH outputs from 30 Java o
 ### Install dependencies
 pip install -r requirements.txt
 ### Run notebooks
-Start Jupyter:
-jupyter notebook
-Open the notebooks in /notebooks and run all cells.
+Start Jupyter: <br>
+jupyter notebook 
+
 ### Generate figures
-Run scripts (optional):
-python scripts/extract_json.py
-python scripts/calculate_stats.py
-python scripts/steady_state_plot.py
+Run scripts (optional): <br>
+python scripts/extract_json.py<br>
+python scripts/calculate_stats.py<br>
+python scripts/steady_state_plot.py<br>
 
 
 ## Dataset Reference
